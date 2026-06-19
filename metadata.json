@@ -1,0 +1,6 @@
+{
+  "name": "Aurelius Ledger",
+  "description": "A sophisticated luxury financial ledger tracker featuring a modern Swiss layout, elegant serif typography, fluid statistics, and customizable savings ceilings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
